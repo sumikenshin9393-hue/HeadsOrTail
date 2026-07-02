@@ -28,5 +28,13 @@ public class HeadsOrTails{
         }
 
         System.out.println("Heads: " + cnt_H + ", Tails: " + cnt_T);
+
+        if(cnt_H > cnt_T){
+
+            System.out.println("You won");
+        }else{
+
+            System.out.println("You lost");
+        }
     }
 }
