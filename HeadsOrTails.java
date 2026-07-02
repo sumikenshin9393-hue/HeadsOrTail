@@ -1,4 +1,5 @@
 import java.util.Random;
+import java.util.Scanner;
 
 public class HeadsOrTails{
 
@@ -7,6 +8,14 @@ public class HeadsOrTails{
         int cnt_H = 0;
         int cnt_T = 0;
         int x;
+
+        System.out.println("Who are you?");
+        System.out.print("> ");
+
+        Scanner sc = new Scanner(System.in);
+        String name = sc.nextLine();
+
+        System.out.println("Hello, " + name + "!");
 
         System.out.println("Tossing a coin...");
 
